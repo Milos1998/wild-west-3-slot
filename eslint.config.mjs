@@ -36,6 +36,6 @@ export default defineConfig([
         },
     },
     {
-        ignores: [".vscode", "assets", "node_modules", "dist", "webpack.config.js"],
+        ignores: [".vscode", "assets", "node_modules", "dist", "docs", "webpack.config.js"],
     },
 ]);
